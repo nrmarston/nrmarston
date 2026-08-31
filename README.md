@@ -9,7 +9,7 @@ Lately, I've been working with **TypeScript**, **React**, **Astro**, **Bun**, **
 - **[Railway React + PostgreSQL Starter](https://github.com/nrmarston/railway-react-postgres-starter)** — A deployable Bun, React, and PostgreSQL starter for Railway.
 - **[Medz](https://github.com/nrmarston/medz)** — A customizable meditation timer built with Astro.
 - **[Bookmarks D1](https://github.com/nrmarston/bookmarks-d1)** — A TypeScript bookmark project built around Cloudflare D1.
-- **[Meteore](https://github.com/nrmarston/meteore)** — A Python project exploring weather data and tooling.
+- **[Crush](https://github.com/nrmarston/crush)** — An offline-first image compression PWA that processes files privately in the browser.
 
 ## What I'm exploring
 
