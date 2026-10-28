@@ -1,8 +1,8 @@
 # Hi, I'm Nico Marston
 
-I'm a web developer building practical products with thoughtful interfaces. I work across the frontend and backend, from browser-based tools to applications backed by PostgreSQL and deployed on Cloudflare or Railway.
+I'm a front-end developer based in London, building responsive websites and web applications. Since 2016, my freelance work has focused on turning client-provided designs into production-ready sites, with extensive Webflow, CMS, HTML, CSS, and JavaScript experience.
 
-**TypeScript · Svelte · React · Astro · Bun · PostgreSQL · Cloudflare**
+I've expanded into **Astro, React, Next.js, TypeScript, and Tailwind CSS** to build more dynamic applications. I'm seeking UK front-end / web development opportunities, preferably remote, and have the right to work in the UK without sponsorship.
 
 ## Featured project: Crush
 
@@ -14,17 +14,22 @@ Built with **Svelte 5, TypeScript, Web Workers, and WebAssembly**, with a cached
 
 [![Crush: local image compression with a visual comparison and batch savings](https://raw.githubusercontent.com/nrmarston/crush/main/docs/screenshots/compression-result.jpg)](https://crush.nicomarston.dev/)
 
-## More selected work
+## Selected commercial contributions
 
-| Project | What it does | Built with |
+- **[State of Streaming](https://www.stateofstreaming.com/)** — Contributed Webflow pages, responsive layouts, CMS collections, and front-end components. Developed an Astro-based YouTube/Google Maps API integration with a server-side proxy to protect API credentials. The current site may include subsequent work by other developers.
+- **[DX](https://getdx.com/)** — Implemented client-provided designs in Webflow, including the podcast section and other marketing/content pages. The client has since replaced much of that site; this describes my earlier contributions.
+
+## Projects in development
+
+These projects work locally and are being prepared for public showcase.
+
+| Project | Focus | Stack |
 | --- | --- | --- |
-| [Medz](https://github.com/nrmarston/medz) | A meditation timer with adjustable sessions, progress feedback, and appearance preferences. | Astro, JavaScript, Tailwind CSS |
-| [Railway React + PostgreSQL Starter](https://github.com/nrmarston/railway-react-postgres-starter) | A full-stack starting point with local development and Railway deployment instructions. | React, TypeScript, Bun, PostgreSQL |
+| Tings | Productivity app with scheduling, checklists, tags, offline storage, and account sync. | React, TypeScript, TanStack Router, Hono, tRPC, Drizzle |
+| Scentbase | Fragrance catalogue with search, filtering, details, charts, and authenticated administration. | Next.js, React, TypeScript, PostgreSQL, Tailwind CSS |
+| QR Menu | Restaurant menu editing, previews, publishing, image uploads, and QR design/export. | Next.js, React, TypeScript, Drizzle, PostgreSQL, Better Auth |
+| Uncharted | Travel-studio website with responsive layouts and reusable components. | Astro, TypeScript, CSS |
 
-## What I bring
+## Connect
 
-- Product interfaces that make everyday tasks easier.
-- Browser-side processing and offline support where they help the user.
-- Practical full-stack development, reusable tools, and straightforward deployment.
-
-I'm interested in web development opportunities and teams building useful, well-considered products.
+[Upwork](https://www.upwork.com/freelancers/nicomarston) · [Email](mailto:nrmarston@gmail.com)
