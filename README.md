@@ -1,20 +1,30 @@
-# Hi, I'm Nico Marston.
+# Hi, I'm Nico Marston
 
-I build practical web products and developer tools, with a focus on clean interfaces, dependable backends, and straightforward deployment.
+I'm a web developer building practical products with thoughtful interfaces. I work across the frontend and backend, from browser-based tools to applications backed by PostgreSQL and deployed on Cloudflare or Railway.
 
-Lately, I've been working with **TypeScript**, **React**, **Astro**, **Bun**, **Python**, and **Cloudflare**.
+**TypeScript · Svelte · React · Astro · Bun · PostgreSQL · Cloudflare**
 
-## Selected work
+## Featured project: Crush
 
-- **[Railway React + PostgreSQL Starter](https://github.com/nrmarston/railway-react-postgres-starter)** — A deployable Bun, React, and PostgreSQL starter for Railway.
-- **[Medz](https://github.com/nrmarston/medz)** — A customizable meditation timer built with Astro.
-- **[Bookmarks D1](https://github.com/nrmarston/bookmarks-d1)** — A TypeScript bookmark project built around Cloudflare D1.
-- **[Crush](https://github.com/nrmarston/crush)** — An offline-first image compression PWA that processes files privately in the browser.
+**[Crush](https://github.com/nrmarston/crush)** is an offline-first image compressor that keeps your files on your device. Convert JPEG, PNG, and WebP images to AVIF, WebP, JPEG, or lossless PNG, compare the results, and download a batch as a ZIP.
 
-## What I'm exploring
+Built with **Svelte 5, TypeScript, Web Workers, and WebAssembly**, with a cached PWA app shell and static hosting on Cloudflare Workers.
 
-- Small, useful products that solve one problem well
-- Modern full-stack TypeScript and edge-native infrastructure
-- Better developer experience through reusable starters and automation
+**[Try the live demo →](https://crush.nicomarston.dev/)** · [Explore the code and architecture](https://github.com/nrmarston/crush#how-it-works)
 
-I'm always interested in thoughtful products, useful open-source tools, and good conversations about building for the web.
+[![Crush: local image compression with a visual comparison and batch savings](https://raw.githubusercontent.com/nrmarston/crush/main/docs/screenshots/compression-result.jpg)](https://crush.nicomarston.dev/)
+
+## More selected work
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Medz](https://github.com/nrmarston/medz) | A meditation timer with adjustable sessions, progress feedback, and appearance preferences. | Astro, JavaScript, Tailwind CSS |
+| [Railway React + PostgreSQL Starter](https://github.com/nrmarston/railway-react-postgres-starter) | A full-stack starting point with local development and Railway deployment instructions. | React, TypeScript, Bun, PostgreSQL |
+
+## What I bring
+
+- Product interfaces that make everyday tasks easier.
+- Browser-side processing and offline support where they help the user.
+- Practical full-stack development, reusable tools, and straightforward deployment.
+
+I'm interested in web development opportunities and teams building useful, well-considered products.
